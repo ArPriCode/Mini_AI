@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+conversation_log.txt
+*.log
+.DS_Store

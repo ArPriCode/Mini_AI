@@ -1,0 +1,107 @@
+=== PHYSICS KNOWLEDGE BASE ===
+
+SECTION: Newton's First Law of Motion
+------------------------
+Newton's First Law states that an object at rest stays at rest, and an object in motion stays in motion with the same speed and in the same direction, unless acted upon by an unbalanced force. This is also known as the law of inertia.
+
+Inertia is the tendency of an object to resist changes in its state of motion. The more massive an object is, the greater its inertia. For example, it's harder to push a heavy truck than a light bicycle because the truck has more inertia.
+
+Key concepts:
+- Objects maintain their state of motion (rest or constant velocity) without external forces
+- Mass is a measure of inertia
+- This law explains why passengers lurch forward when a car suddenly stops
+
+
+SECTION: Newton's Second Law of Motion
+------------------------
+Newton's Second Law describes the relationship between force, mass, and acceleration. It states that the acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass.
+
+The mathematical formula is: F = ma
+Where:
+- F is the net force (measured in Newtons)
+- m is the mass (measured in kilograms)
+- a is the acceleration (measured in meters per second squared)
+
+This means that:
+- If you apply more force to an object, it accelerates more
+- If an object has more mass, the same force produces less acceleration
+- Doubling the force doubles the acceleration
+- Doubling the mass halves the acceleration
+
+Example: If you push a 2 kg object with a force of 10 N, the acceleration would be 10/2 = 5 m/s².
+
+
+SECTION: Newton's Third Law of Motion
+------------------------
+Newton's Third Law states that for every action, there is an equal and opposite reaction. This means that forces always come in pairs - action and reaction forces.
+
+Important points:
+- Action and reaction forces are equal in magnitude
+- They act in opposite directions
+- They act on different objects
+- They occur simultaneously
+
+Examples:
+- When you push against a wall, the wall pushes back on you with equal force
+- A rocket moves forward by expelling gas backward
+- When you jump, you push down on the Earth, and the Earth pushes up on you
+
+
+SECTION: Law of Universal Gravitation
+------------------------
+Newton's Law of Universal Gravitation states that every particle attracts every other particle in the universe with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between their centers.
+
+The mathematical formula is: F = G × (m₁ × m₂) / r²
+
+Where:
+- F is the gravitational force between two objects (in Newtons)
+- G is the gravitational constant (6.674 × 10⁻¹¹ N⋅m²/kg²)
+- m₁ is the mass of the first object (in kilograms)
+- m₂ is the mass of the second object (in kilograms)
+- r is the distance between the centers of the two objects (in meters)
+
+Key insights:
+- Gravitational force depends on BOTH masses - if either mass increases, the force increases
+- The force decreases with the square of distance - if you double the distance, the force becomes 1/4 as strong
+- Gravity is always attractive, never repulsive
+- This law explains planetary orbits, moon phases, tides, and why objects fall to Earth
+
+Example: The gravitational force between Earth and an apple is the same magnitude as the force between the apple and Earth (Third Law), but because Earth is so massive, it barely moves while the apple falls noticeably.
+
+
+SECTION: Force and Acceleration
+------------------------
+Force is a push or pull that can cause an object to accelerate, decelerate, or change direction. The relationship between force and acceleration is fundamental to understanding motion.
+
+Types of forces:
+- Applied force: A force applied to an object by a person or another object
+- Gravitational force: The attractive force between objects with mass
+- Friction force: A force that opposes motion between surfaces in contact
+- Normal force: The support force exerted by a surface
+- Tension force: The pulling force transmitted through a string, rope, or cable
+
+Net force is the sum of all forces acting on an object. Only the net force determines the acceleration, not individual forces.
+
+Example: If you push a box to the right with 50 N and friction opposes with 20 N, the net force is 30 N to the right.
+
+
+SECTION: Mass vs Weight
+------------------------
+Mass and weight are different concepts that are often confused:
+
+Mass:
+- A measure of the amount of matter in an object
+- Measured in kilograms (kg)
+- Does not change with location
+- A measure of inertia
+
+Weight:
+- The gravitational force acting on an object
+- Measured in Newtons (N)
+- Changes depending on gravitational field strength
+- Calculated as: Weight = mass × gravitational acceleration (W = mg)
+
+On Earth, g ≈ 9.8 m/s², so a 10 kg object weighs approximately 98 N.
+On the Moon, g ≈ 1.6 m/s², so the same 10 kg object weighs only 16 N.
+
+The object's mass remains 10 kg in both locations, but its weight changes.
