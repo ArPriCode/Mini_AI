@@ -1,4 +1,4 @@
-# Mini AI Projects
+# Mini AI Project
 
 Collection of AI-powered projects with OpenAI integration.
 
